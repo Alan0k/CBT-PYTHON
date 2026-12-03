@@ -1,0 +1,8 @@
+import requests
+
+URL = "https://script.google.com/macros/s/AKfycbzQ9YffC-f5g-sTRWc1zX9nEjELKc7CX7PGmJ_On96dAQQFd5Bid6J-ywaQbu8jFbxb/exec?token=••••••••••••••••"
+
+# records = data hasil baca mesin, formatnya:
+# [{"user_id": "12", "timestamp": "2026-11-23 07:15:02", "status": "Masuk"}, ...]
+resp = requests.post(URL, json=records, timeout=60)
+print(resp.json())
